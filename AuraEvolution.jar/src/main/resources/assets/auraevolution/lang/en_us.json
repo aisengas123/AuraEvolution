@@ -1,0 +1,7 @@
+{
+  "commands.auraevolution.status": "Aura: %s / 1,000,000 | Gate: %s",
+  "commands.auraevolution.gained": "Aura increased by %s.",
+  "commands.auraevolution.blocked": "Aura cap reached (%s). Complete the gate quest before gaining more.",
+  "commands.auraevolution.quest_complete": "Gate quest marked complete. Aura progression unlocked.",
+  "commands.auraevolution.no_gate": "There is no active gate quest."
+}
